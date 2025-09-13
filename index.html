@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breach-Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Breach-Monitor</h1>
+    <p>Upload your phone data (contacts, apps, messages) to scan for potential threats and breaches.</p>
+
+    <input type="file" id="fileInput" multiple>
+    <button id="startScan">Start Scan</button>
+
+    <div id="progressContainer">
+      <div id="progressBar"></div>
+    </div>
+
+    <h2>Scan Results</h2>
+    <ul id="results"></ul>
+
+    <button id="downloadReport">Download PDF Report</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
